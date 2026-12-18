@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://thegenuinehub.com/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority><image:image><image:loc>https://thegenuinehub.com/images/og-image.png</image:loc></image:image></url>
+  <url><loc>https://thegenuinehub.com/privacy-policy/</loc><lastmod>2026-12-14</lastmod><priority>0.3</priority></url>
+  <url><loc>https://thegenuinehub.com/terms-and-conditions/</loc><lastmod>2026-12-14</lastmod><priority>0.3</priority></url>
+  <url><loc>https://thegenuinehub.com/affiliate-disclosure/</loc><lastmod>2026-12-14</lastmod><priority>0.3</priority></url>
+  <url><loc>https://thegenuinehub.com/medical-disclaimer/</loc><lastmod>2026-12-14</lastmod><priority>0.3</priority></url>
+  <url><loc>https://thegenuinehub.com/blog/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://thegenuinehub.com/blog/yu-sleep-review/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority><image:image><image:loc>https://thegenuinehub.com/images/blog/yu-sleep-review-og.png</image:loc></image:image></url>
+</urlset>
